@@ -1,10 +1,10 @@
 {
-  "name": "test",
+  "name": "placasbrasil-search",
   "version": "1.0.0",
-  "description": "Test",
-  "main": "test.js",
+  "description": "PlacasBrasil Search",
+  "main": "search.js",
   "scripts": {
-    "test": "node test.js"
+    "search": "node search.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

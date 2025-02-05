@@ -154,7 +154,7 @@ async function processPlates(inputPath, outputPath, format = 'json') {
 // Get command line arguments
 const args = process.argv.slice(2);
 if (args.length < 2 || args.length > 3) {
-    console.error('Usage: npm run test <input-file> <output-file> [format]');
+    console.error('Usage: npm run search <input-file> <output-file> [format]');
     console.error('Format can be either "json" or "csv" (defaults to json)');
     process.exit(1);
 }
